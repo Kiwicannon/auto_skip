@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Intro Skipper",
+  "version": "1.0",
+  "description": "Automatically skips video introductions and recap segments.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

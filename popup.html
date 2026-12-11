@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body { width: 360px; font-family: sans-serif; padding: 12px; }
+    label { display: block; margin-bottom: 6px; font-weight: bold; }
+    input[type="text"] { width: 100%; box-sizing: border-box; padding: 6px; margin-bottom: 10px; }
+    button { width: 100%; padding: 8px; cursor: pointer; }
+    #status { margin-top: 8px; color: green; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <label>
+    <input type="checkbox" id="autoSkip" checked /> Enable Intro Skipper
+  </label>
+  <label>
+    <input type="checkbox" id="autoSkipRecap" checked /> Enable Recap Skipper
+  </label>
+
+  <label for="defaultSelectorInput">Default Selectors:</label>
+    .skip-intro,
+    .nydp-skip-intro-button,
+    button[data-uia='player-skip-intro'],
+    .ytp-ad-skip-button,
+    button[aria-label='Skip Intro']
+  <label for="customSelectorInput">Custom Selectors (comma-separated):</label>
+  <input type="text" id="customSelectorInput" placeholder=".my-skip-btn, #skip-ad" />
+
+  <button id="saveBtn">Save Settings</button>
+  <div id="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
